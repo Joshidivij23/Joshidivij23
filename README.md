@@ -1,6 +1,6 @@
 # Hi, I'm Divij
 
-**Embedded systems and software engineering student, graduating August 2027.** I like building things end to end:
+**Systems Engineering master's student, graduating August 2027.** I like building things end to end:
 firmware on real boards, tools that check their own answers, and apps I actually use every day.
 
 - **Currently:** using my own job-matching app for my job search (it scores roles every day).
